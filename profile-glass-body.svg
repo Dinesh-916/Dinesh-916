@@ -1,0 +1,140 @@
+<svg width="860" height="540" viewBox="0 0 860 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Continuous Light Violet to Light Blue Background -->
+    <linearGradient id="unifiedBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e9d5ff"/>
+      <stop offset="50%" stop-color="#ddd6fe"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+
+    <!-- Frosted Glass Card Surface -->
+    <linearGradient id="glassSurface" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#f0f9ff" stop-opacity="0.42"/>
+    </linearGradient>
+
+    <linearGradient id="glassBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <style>
+      .float1 { animation: floatSlow 5.2s ease-in-out infinite; }
+      .float2 { animation: floatSlow 6.0s ease-in-out infinite 0.7s; }
+      .float3 { animation: floatSlow 5.6s ease-in-out infinite 1.4s; }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      .sec-heading { font: 700 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #1e1b4b; }
+      .card-title { font: 700 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #1e1b4b; }
+      .card-desc { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #334155; }
+      .pill-text { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #1e1b4b; }
+      .sub-pill { font: 600 10.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: #4338ca; }
+      .connect-text { font: 600 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #1e1b4b; }
+    </style>
+  </defs>
+
+  <!-- Full-bleed Violet to Blue Background -->
+  <rect x="0" y="0" width="860" height="540" rx="22" fill="url(#unifiedBg)"/>
+
+  <!-- Subtle Sparkles matching the Chibi Banner -->
+  <circle cx="65" cy="45" r="4" fill="#ffffff" fill-opacity="0.75"/>
+  <circle cx="805" cy="70" r="5" fill="#ffffff" fill-opacity="0.75"/>
+  <circle cx="48" cy="485" r="4.5" fill="#ffffff" fill-opacity="0.7"/>
+  <circle cx="815" cy="495" r="6" fill="#ffffff" fill-opacity="0.8"/>
+
+  <!-- Section 1: Featured Repositories -->
+  <text x="55" y="42" class="sec-heading">🚀 Featured Repositories</text>
+
+  <!-- Repo Card 1 -->
+  <g class="float1">
+    <rect x="55" y="58" width="236" height="155" rx="16" fill="url(#glassSurface)" stroke="url(#glassBorder)" stroke-width="1.6"/>
+    <text x="73" y="88" class="card-title">🤖 AI / ML Applications</text>
+    <text x="73" y="110" class="card-desc">End-to-end machine learning</text>
+    <text x="73" y="127" class="card-desc">models, predictive pipelines,</text>
+    <text x="73" y="144" class="card-desc">and intelligent automation.</text>
+    <rect x="73" y="165" width="58" height="22" rx="11" fill="#8b5cf6" fill-opacity="0.16"/>
+    <text x="84" y="180" class="sub-pill">Python</text>
+    <rect x="137" y="165" width="64" height="22" rx="11" fill="#3b82f6" fill-opacity="0.16"/>
+    <text x="147" y="180" class="sub-pill">PyTorch</text>
+  </g>
+
+  <!-- Repo Card 2 -->
+  <g class="float2">
+    <rect x="312" y="58" width="236" height="155" rx="16" fill="url(#glassSurface)" stroke="url(#glassBorder)" stroke-width="1.6"/>
+    <text x="330" y="88" class="card-title">🧠 Deep Learning &amp; NLP</text>
+    <text x="330" y="110" class="card-desc">Neural network architectures,</text>
+    <text x="330" y="127" class="card-desc">transformers, and Hugging Face</text>
+    <text x="330" y="144" class="card-desc">language model fine-tuning.</text>
+    <rect x="330" y="165" width="76" height="22" rx="11" fill="#8b5cf6" fill-opacity="0.16"/>
+    <text x="339" y="180" class="sub-pill">TensorFlow</text>
+    <rect x="412" y="165" width="56" height="22" rx="11" fill="#3b82f6" fill-opacity="0.16"/>
+    <text x="424" y="180" class="sub-pill">Keras</text>
+  </g>
+
+  <!-- Repo Card 3 -->
+  <g class="float3">
+    <rect x="569" y="58" width="236" height="155" rx="16" fill="url(#glassSurface)" stroke="url(#glassBorder)" stroke-width="1.6"/>
+    <text x="587" y="88" class="card-title">⚙️ Backend &amp; MLOps</text>
+    <text x="587" y="110" class="card-desc">Scalable Flask inference APIs,</text>
+    <text x="587" y="127" class="card-desc">containerized Docker builds,</text>
+    <text x="587" y="144" class="card-desc">and MongoDB / MySQL storage.</text>
+    <rect x="587" y="165" width="54" height="22" rx="11" fill="#8b5cf6" fill-opacity="0.16"/>
+    <text x="599" y="180" class="sub-pill">Flask</text>
+    <rect x="647" y="165" width="60" height="22" rx="11" fill="#3b82f6" fill-opacity="0.16"/>
+    <text x="658" y="180" class="sub-pill">Docker</text>
+  </g>
+
+  <!-- Section 2: Languages & Tools Glass Panel -->
+  <rect x="55" y="238" width="750" height="165" rx="18" fill="url(#glassSurface)" stroke="url(#glassBorder)" stroke-width="1.6"/>
+  <text x="80" y="272" class="sec-heading">🛠️ Languages &amp; Tools</text>
+
+  <!-- Row 1 Pills: AI / ML -->
+  <rect x="80" y="290" width="84" height="30" rx="15" fill="#ffffff" fill-opacity="0.78" stroke="#c4b5fd" stroke-width="1"/>
+  <text x="99" y="310" class="pill-text">🐍 Python</text>
+
+  <rect x="174" y="290" width="92" height="30" rx="15" fill="#ffffff" fill-opacity="0.78" stroke="#c4b5fd" stroke-width="1"/>
+  <text x="191" y="310" class="pill-text">🔥 PyTorch</text>
+
+  <rect x="276" y="290" width="110" height="30" rx="15" fill="#ffffff" fill-opacity="0.78" stroke="#c4b5fd" stroke-width="1"/>
+  <text x="293" y="310" class="pill-text">🧠 TensorFlow</text>
+
+  <rect x="396" y="290" width="80" height="30" rx="15" fill="#ffffff" fill-opacity="0.78" stroke="#c4b5fd" stroke-width="1"/>
+  <text x="414" y="310" class="pill-text">⚡ Keras</text>
+
+  <rect x="486" y="290" width="126" height="30" rx="15" fill="#ffffff" fill-opacity="0.78" stroke="#c4b5fd" stroke-width="1"/>
+  <text x="502" y="310" class="pill-text">🤗 Hugging Face</text>
+
+  <rect x="622" y="290" width="80" height="30" rx="15" fill="#ffffff" fill-opacity="0.78" stroke="#c4b5fd" stroke-width="1"/>
+  <text x="640" y="310" class="pill-text">🌶️ Flask</text>
+
+  <!-- Row 2 Pills: Backend, DB & DevOps -->
+  <rect x="80" y="334" width="88" height="30" rx="15" fill="#ffffff" fill-opacity="0.78" stroke="#93c5fd" stroke-width="1"/>
+  <text x="98" y="354" class="pill-text">🌐 HTML5</text>
+
+  <rect x="178" y="334" width="104" height="30" rx="15" fill="#ffffff" fill-opacity="0.78" stroke="#93c5fd" stroke-width="1"/>
+  <text x="195" y="354" class="pill-text">🍃 MongoDB</text>
+
+  <rect x="292" y="334" width="88" height="30" rx="15" fill="#ffffff" fill-opacity="0.78" stroke="#93c5fd" stroke-width="1"/>
+  <text x="310" y="354" class="pill-text">🐬 MySQL</text>
+
+  <rect x="390" y="334" width="90" height="30" rx="15" fill="#ffffff" fill-opacity="0.78" stroke="#93c5fd" stroke-width="1"/>
+  <text x="408" y="354" class="pill-text">🐳 Docker</text>
+
+  <rect x="490" y="334" width="72" height="30" rx="15" fill="#ffffff" fill-opacity="0.78" stroke="#93c5fd" stroke-width="1"/>
+  <text x="508" y="354" class="pill-text">🌿 Git</text>
+
+  <rect x="572" y="334" width="82" height="30" rx="15" fill="#ffffff" fill-opacity="0.78" stroke="#93c5fd" stroke-width="1"/>
+  <text x="590" y="354" class="pill-text">🐧 Linux</text>
+
+  <!-- Section 3: Connect With Me Footer Strip -->
+  <rect x="55" y="424" width="750" height="82" rx="18" fill="url(#glassSurface)" stroke="url(#glassBorder)" stroke-width="1.6"/>
+  <text x="80" y="471" class="sec-heading">🤝 Connect with me:</text>
+
+  <rect x="275" y="446" width="235" height="38" rx="19" fill="#ffffff" fill-opacity="0.82" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="295" y="470" class="connect-text">👔 LinkedIn: dinesh-reddy</text>
+
+  <rect x="525" y="446" width="255" height="38" rx="19" fill="#ffffff" fill-opacity="0.82" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="543" y="470" class="connect-text">📧 poreddyreddy06@gmail.com</text>
+</svg>
