@@ -1,6 +1,7 @@
 
 <div align="center">
 
+
 <!-- Clickable Profile Avatar Toggle -->
 <details open>
   <summary>
