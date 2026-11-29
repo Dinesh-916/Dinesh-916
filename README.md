@@ -14,7 +14,7 @@
 <br/>
 
 <!-- Top Glass Card: Core Engineering Focus & 12 Languages/Tools -->
-<img src="./profile-glass-top.svg" alt="Core Engineering Tracks and Tech Stack" width="860" />
+<img src="./profile-glass-body.svg" alt="Core Engineering Tracks and Tech Stack" width="860" />
 
 <br/>
 
