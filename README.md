@@ -31,7 +31,7 @@
 <br/>
 
 <!-- Top Light Violet-to-Blue Glass Section: Engineering Focus & Tools -->
-<img src="./profile-glass-top.svg" alt="Featured Engineering Focus & Tools" width="860" />
+<img src="./profile-glass-body.svg" alt="Featured Engineering Focus & Tools" width="860" />
 
 <br/>
 
