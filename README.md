@@ -24,7 +24,7 @@
   </summary>
   <br/>
   <a href="https://dinesh-916.github.io" target="_blank">
-    <img src="./dinesh-chibi-banner.svg" alt="Dinesh Reddy Chibi Qualities Banner" width="860" />
+    <img src="./dinesh-chibi-banner.png.png" alt="Dinesh Reddy Chibi Qualities Banner" width="860" />
   </a>
 </details>
 
