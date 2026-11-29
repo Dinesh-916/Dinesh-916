@@ -8,7 +8,7 @@
     <sub>✨ <b>Click my profile image above to toggle my Chibi &amp; Qualities Card!</b> ✨</sub>
   </summary>
   <br/>
-  <img src="./dinesh-chibi-banner.svg" alt="Dinesh Reddy Chibi Qualities Banner" width="860" />
+  <img src="./dinesh-chibi-banner.png.png" alt="Dinesh Reddy Chibi Qualities Banner" width="860" />
 </details>
 
 <br/>
