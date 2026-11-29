@@ -1,0 +1,35 @@
+<svg width="424" height="145" viewBox="0 0 424 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e9d5ff"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <linearGradient id="glassInner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#f0f9ff" stop-opacity="0.48"/>
+    </linearGradient>
+    <style>
+      .bob { animation: floatCard 5s ease-in-out infinite 0.6s; }
+      @keyframes floatCard {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      .r-title { font: 700 15px 'Segoe UI', Ubuntu, Sans-Serif; fill: #312e81; }
+      .r-desc { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #334155; }
+      .r-meta { font: 600 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #475569; }
+      .r-pill { font: 600 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: #4338ca; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="424" height="145" rx="18" fill="url(#cardBg)"/>
+  <g class="bob">
+    <rect x="10" y="10" width="404" height="125" rx="15" fill="url(#glassInner)" stroke="#ffffff" stroke-width="1.6"/>
+    <text x="26" y="38" class="r-title">📂 NBA-shot-selection-prediction</text>
+    <rect x="336" y="22" width="62" height="20" rx="10" fill="#8b5cf6" fill-opacity="0.16" stroke="#c4b5fd"/>
+    <text x="348" y="35" class="r-pill">Public</text>
+    <text x="26" y="64" class="r-desc">Machine learning predictive analytics project for</text>
+    <text x="26" y="82" class="r-desc">NBA shot selection and Kobe Bryant shot data.</text>
+    <circle cx="32" cy="110" r="5.5" fill="#f59e0b"/>
+    <text x="44" y="114" class="r-meta">Jupyter Notebook</text>
+    <text x="315" y="114" class="r-pill">Open Repo ↗</text>
+  </g>
+</svg>
